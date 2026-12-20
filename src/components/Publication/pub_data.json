@@ -2513,5 +2513,118 @@
     "code": "",
     "confExtra": "",
     "isJournal": false
+  },
+  {
+    "title": "ReGraph: Iterative Graph Reading for Open-Ended Reasoning with Large Language Models.", 
+    "authors": [
+      "Wei Zhuo",
+      "Siqiang Luo"     
+    ],
+    "conference": "ICLR",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 87,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning.", 
+    "authors": [
+      "Haoran Luo",
+      "Shangyang Wu",
+      "Ziyue Zhu",
+      "Qika Lin",
+      "Jiapu Wang",
+      "Siqiang Luo",
+      "Luu Anh Tuan",
+      "Wei Zhuo"
+    ],
+    "conference": "ICLR",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 88,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "ARTEA: Theory-Guided Hierarchical Graph Index for High-Performance ANN Search.", 
+    "authors": [
+      "Weitang Ye",
+      "Dingheng Mo",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 89,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "ResCard: A Residual Compositional Cardinality Estimator Conditioned on DBMS Statistics.", 
+    "authors": [
+      "Zizhong Meng",
+      "Cheng Long",
+      "Siqiang Luo",
+      "Gao Cong"
+    ],
+    "conference": "SIGMOD",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 90,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
   }
 ]
