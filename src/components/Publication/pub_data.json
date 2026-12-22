@@ -599,34 +599,6 @@
     "confExtra": "",
     "isJournal": false
   },
-  // {
-  //   "title": "Example Searcher: A Spatial Query System via Example.",
-  //   "authors": [
-  //     "Jun Xuan Yew",
-  //     "Ningyi Liao",
-  //     "Dingheng Mo",
-  //     "Siqiang Luo"
-  //   ],
-  //   "conference": "ICDE",
-  //   "year": 2023,
-  //   "video": "https://drive.google.com/drive/folders/1IpTMZLlT2978GYs911JUoCcb2tGZvaRi",
-  //   "href": "https://siqiangluo.com/publication/",
-  //   "description": "Example Searcher is demonstration system for spatial query via examples. ",
-  //   "imgSrc": "",
-  //   "keywords": [
-  //     "Graph Algorithms"
-  //   ],
-  //   "subKeywords": [
-  //     "Graph Algorithms"
-  //   ],
-  //   "id": 21,
-  //   "isExtension": false,
-  //   "hasExtension": -1,
-  //   "isVisible": true,
-  //   "code": "",
-  //   "confExtra": "Demo",
-  //   "isJournal": false
-  // },
   {
     "title": "Multi-Task Processing in Vertex-Centric Graph Algorithms: Evaluations and Insights.",
     "authors": [
@@ -746,36 +718,6 @@
     "confExtra": "",
     "isJournal": false
   },
-  // {
-  //   "title": "Deep Graph Structural Infomax.",
-  //   "authors": [
-  //     "Wenting Zhao",
-  //     "Gongping Xu",
-  //     "Zhen Cui",
-  //     "Siqiang Luo",
-  //     "Cheng Long",
-  //     "Tong Zhang. "
-  //   ],
-  //   "conference": "AAAI",
-  //   "year": 2023,
-  //   "video": "",
-  //   "href": "",
-  //   "description": "Deep Graph Structural Infomax (DGSI) introduces a deep learning framework designed to maximize the mutual information between the structure of a graph and its node representations. This approach is grounded in the concept of infomax, which aims to create representations that preserve as much relevant information as possible about the input data. In the context of graphs, this means learning embeddings that retain the structural properties and relationships between nodes, which are crucial for downstream tasks like link prediction, node classification, and community detection. DGSI leverages a combination of graph convolutional networks (GCNs) and a global-local infomax objective, where the model is trained to maximize the mutual information between global graph-level representations and local node-level representations. This dual focus allows DGSI to capture both macro-level patterns and micro-level details within the graph, leading to more informative and robust embeddings. The paper presents extensive experiments on several benchmark datasets, demonstrating that DGSI outperforms existing methods in terms of both accuracy and computational efficiency. This research contributes to the growing field of unsupervised learning on graphs, providing a powerful new tool for graph representation learning.",
-  //   "imgSrc": "",
-  //   "keywords": [
-  //     "Graph Algorithms"
-  //   ],
-  //   "subKeywords": [
-  //     "Graph Learning"
-  //   ],
-  //   "id": 26,
-  //   "isExtension": false,
-  //   "hasExtension": -1,
-  //   "isVisible": false,
-  //   "code": "",
-  //   "confExtra": "",
-  //   "isJournal": false
-  // },
   {
     "title": "DMCS : Density Modularity based Community Search.",
     "authors": [
@@ -1583,35 +1525,6 @@
     "confExtra": "",
     "isJournal": false
   },
-  // {
-  //   "title": "Distributed Spatial Keyword Querying on Road Networks.",
-  //   "authors": [
-  //     "Siqiang Luo",
-  //     "Yifeng Luo",
-  //     "Shuigeng Zhou",
-  //     "Gao Cong",
-  //     "Jihong Guan"
-  //   ],
-  //   "conference": "EDBT",
-  //   "year": 2014,
-  //   "video": "",
-  //   "href": "https://openproceedings.org/2014/conf/edbt/LuoLZCG14.pdf",
-  //   "description": "",
-  //   "imgSrc": "",
-  //   "keywords": [
-  //     "spatial"
-  //   ],
-  //   "subKeywords": [
-  //     "others"
-  //   ],
-  //   "id": 55,
-  //   "isExtension": false,
-  //   "hasExtension": -1,
-  //   "isVisible": true,
-  //   "code": "",
-  //   "confExtra": "",
-  //   "isJournal": false
-  // },
   {
     "title": "Shortest path and distance queries on road networks: towards bridging theory and practice.",
     "authors": [
@@ -2013,34 +1926,6 @@
     "confExtra": "",
     "isJournal": false
   },
-  // {
-  //   "title": "Towards Graph Foundation Models: Training on Knowledge Graphs Enables Transferability to General Graphs.", 
-  //   "authors": [
-  //     "Kai Wang",
-  //     "Siqiang Luo",
-  //     "Caihua Shan",
-  //     "Yifei Shen"
-  //   ],
-  //   "conference": "NeurIPS",
-  //   "year": 2025,
-  //   "video": "",
-  //   "href": "",
-  //   "description": "",
-  //   "imgSrc": "",
-  //   "keywords": [
-  //     "Graph Algorithms"
-  //   ],
-  //   "subKeywords": [
-  //     "Graph Learning" 
-  //   ],
-  //   "id": 70,
-  //   "isExtension": false,
-  //   "hasExtension": -1,
-  //   "isVisible": true,
-  //   "code": "",
-  //   "confExtra": "",
-  //   "isJournal": false
-  // },
   {
     "title": "When Deepfake Detection Meets Graph Neural Network: a Unified and Lightweight Framework.", 
     "authors": [
