@@ -30,7 +30,7 @@ const keyValuePublications = keyValuePubsId.map((id) => {
 
 const graphPubsId: number[] = [
   0,1,6,7,8,9,11,12,13,14,17,18,19,20,
-  22,24,25,27,29,31,32,34,35,36,38,40,42,43,
+  22,24,25,27,29,31,32,35,36,38,40,42,43,
   44,45,47,48,49,50,53,54,56,59,61,62,64,65,66,67
 ];
 
@@ -41,7 +41,7 @@ const graphPublications = graphPubsId.map((id) => {
 });
 
 // modify the label of Aster
-graphPublications[37]!.subKeywords = ["Graph System"];
+graphPublications.find((pub) => pub.id === 59)!.subKeywords = ["Graph System"];
 
 const allPeople = peopleData.phds.map((person) => {
   return {
