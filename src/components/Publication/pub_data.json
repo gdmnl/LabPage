@@ -452,34 +452,6 @@
     "isJournal": false
   },
   {
-    "title": "LLM as Prompter: Low-resource Inductive Reasoning on Arbitrary Knowledge Graphs.",
-    "authors": [
-      "Kai Wang",
-      "Yuwei Xu",
-      "Zhiyong Wu",
-      "Siqiang Luo"
-    ],
-    "conference": "ACL",
-    "year": 2024,
-    "video": "",
-    "href": "https://arxiv.org/pdf/2402.11804",
-    "description": "It is effective to use large language models (LLMs) as prompters for inductive reasoning on arbitrary knowledge graphs, even under low-resource settings.",
-    "imgSrc": "",
-    "keywords": [
-      "Graph Algorithms"
-    ],
-    "subKeywords": [
-      "others"
-    ],
-    "id": 16,
-    "isExtension": false,
-    "hasExtension": -1,
-    "isVisible": true,
-    "code": "",
-    "confExtra": "Findings",
-    "isJournal": false
-  },
-  {
     "title": "Machine Learning for Subgraph Extraction: Methods, Applications and Challenges.",
     "authors": [
       "Yow Kai Siong",
@@ -924,36 +896,6 @@
     "isJournal": false
   },
   {
-    "title": "Spiking Graph Convolutional Networks. ",
-    "authors": [
-      "Zulun Zhu",
-      "Jiaying Peng",
-      "Jintang Li",
-      "Liang Chen",
-      "Qi Yu",
-      "Siqiang Luo"
-    ],
-    "conference": "IJCAI",
-    "year": 2022,
-    "video": "",
-    "href": "https://arxiv.org/pdf/2205.02767.pdf",
-    "description": "When the energy-saving SNNs meet graphs. ",
-    "imgSrc": "",
-    "keywords": [
-      "Graph Algorithms"
-    ],
-    "subKeywords": [
-      "Graph Learning"
-    ],
-    "id": 34,
-    "isExtension": false,
-    "hasExtension": -1,
-    "isVisible": true,
-    "code": "",
-    "confExtra": "",
-    "isJournal": false
-  },
-  {
     "title": "Finding Global Homophily in Graph Neural Networks When Meeting Heterophily. ",
     "authors": [
       "Xiang Li",
@@ -1064,36 +1006,6 @@
     "isExtension": true,
     "hasExtension": -1,
     "isVisible": false,
-    "code": "",
-    "confExtra": "",
-    "isJournal": true
-  },
-  {
-    "title": "ROAM: A Fundamental Routing Query on Road Networks with Efficiency.",
-    "authors": [
-      "Siqiang Luo",
-      "Reynold Cheng",
-      "Ben Kao",
-      "Xiaokui Xiao",
-      "Shuigeng Zhou",
-      "Jiafeng Hu"
-    ],
-    "conference": "TKDE",
-    "year": 2020,
-    "video": "",
-    "href": "https://lostronghku.github.io/pub/TKDE19-ROAM.pdf",
-    "description": "A fundamental routing query inspired by the application of Ride-Sharing.",
-    "imgSrc": "",
-    "keywords": [
-      "Graph Algorithms"
-    ],
-    "subKeywords": [
-      "others"
-    ],
-    "id": 39,
-    "isExtension": false,
-    "hasExtension": -1,
-    "isVisible": true,
     "code": "",
     "confExtra": "",
     "isJournal": true
@@ -1440,35 +1352,6 @@
     "isJournal": false
   },
   {
-    "title": "SEQ: Example-based Query for Spatial Objects.",
-    "authors": [
-      "Siqiang Luo",
-      "Jiafeng Hu",
-      "Reynold Cheng",
-      "Jing Yan",
-      "Ben Kao"
-    ],
-    "conference": "CIKM",
-    "year": 2017,
-    "video": "",
-    "href": "https://lostronghku.github.io/pub/cikm17-seq.pdf",
-    "description": "The first study that incorporates the example-based query into spatial database. ",
-    "imgSrc": "",
-    "keywords": [
-      "spatial"
-    ],
-    "subKeywords": [
-      "others"
-    ],
-    "id": 52,
-    "isExtension": false,
-    "hasExtension": -1,
-    "isVisible": true,
-    "code": "",
-    "confExtra": "",
-    "isJournal": false
-  },
-  {
     "title": "Effective Community Search for Large Attributed Graphs.",
     "authors": [
       "Yixiang Fang",
@@ -1548,35 +1431,6 @@
       "Graph Data Analytics"
     ],
     "id": 56,
-    "isExtension": false,
-    "hasExtension": -1,
-    "isVisible": true,
-    "code": "",
-    "confExtra": "",
-    "isJournal": false
-  },
-  {
-    "title": "DISKs: A System for Distributed Spatial Group Keyword Search on Road Networks.",
-    "authors": [
-      "Siqiang Luo",
-      "Yifeng Luo",
-      "Shuigeng Zhou",
-      "Gao Cong",
-      "Jihong Guan"
-    ],
-    "conference": "VLDB",
-    "year": 2012,
-    "video": "",
-    "href": "https://dl.acm.org/doi/10.14778/2367502.2367549",
-    "description": "",
-    "imgSrc": "",
-    "keywords": [
-      "Graph Algorithms"
-    ],
-    "subKeywords": [
-      "others"
-    ],
-    "id": 57,
     "isExtension": false,
     "hasExtension": -1,
     "isVisible": true,
@@ -2088,35 +1942,6 @@
       "Application Specialized" 
     ],
     "id": 76,
-    "isExtension": false,
-    "hasExtension": -1,
-    "isVisible": true,
-    "code": "",
-    "confExtra": "",
-    "isJournal": false
-  },
-  {
-    "title": "DIFFCOM: Conditional Discrete Diffusion Model for Community Search.", 
-    "authors": [
-      "Ling Li",
-      "Liang Bai",
-      "Siqiang Luo",
-      "Yejiang Wang",
-      "Yuhai Zhao"
-    ],
-    "conference": "ICDE",
-    "year": 2026,
-    "video": "",
-    "href": "",
-    "description": "",
-    "imgSrc": "",
-    "keywords": [
-      "Graph Algorithms"
-    ],
-    "subKeywords": [
-      "Graph Data Analytics" 
-    ],
-    "id": 77,
     "isExtension": false,
     "hasExtension": -1,
     "isVisible": true,

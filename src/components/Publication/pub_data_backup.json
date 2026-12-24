@@ -1,0 +1,2453 @@
+[
+  {
+    "title": "Benchmarking Spectral Graph Neural Networks: A Comprehensive Study on Effectiveness and Efficiency.",
+    "authors": [
+      "Ningyi Liao",
+      "Haoyu Liu",
+      "Zulun Zhu",
+      "Siqiang Luo",
+      "Laks V.S. Lakshmanan"
+    ],
+    "conference": "arXiv",
+    "year": 2025,
+    "video": "",
+    "href": "https://arxiv.org/abs/2406.09675",
+    "description": "A Comprehensive benchmarks for evaluating spectral graph neural networks (GNNs).",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 0,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "https://github.com/gdmnl/Spectral-GNN-Benchmark",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "SIMGA: A simple and effective heterophilous graph neural network with efficient global aggregation.",
+    "authors": [
+      "Haoyu Liu",
+      "Ningyi Liao",
+      "Siqiang Luo"
+    ],
+    "conference": "arXiv",
+    "year": 2025,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2305.09958",
+    "description": "The first one to use SimRank to tackle Graph neural networks (GNNs) with heterophily.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 1,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "CAMAL: Optimizing LSM-trees via Active Learning.",
+    "authors": [
+      "Weiping Yu",
+      "Siqiang Luo",
+      "Zihao Yu",
+      "Gao Cong"
+    ],
+    "conference": "SIGMOD",
+    "year": 2025,
+    "video": "",
+    "href": "https://dl.acm.org/doi/pdf/10.1145/3677138",
+    "description": "The first research that uses active learning to optimize LSM-trees.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Instance Optimization"
+    ],
+    "id": 2,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/NTU-Siqiang-Group/CAMAL",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Structural Designs Meet Optimality: Exploring Optimized LSM-tree Structures in A Colossal Configuration Space.",
+    "authors": [
+      "Junfeng Liu*",
+      "Fan Wang*",
+      "Dingheng Mo",
+      "Siqiang Luo. (* Equal Contribution)"
+    ],
+    "conference": "SIGMOD",
+    "year": 2024,
+    "video": "https://www.youtube.com/watch?v=ZgNyIsNxlGk",
+    "href": "/docs/moose_corrected_version.pdf",
+    "description": "A research that analyzes the optimality of LSM operators and build a KV system Moose.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Instance Optimization"
+    ],
+    "id": 3,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/NTU-Siqiang-Group/MooseLSM",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Learning to Optimize LSM-trees: Towards A Reinforcement Learning based Key-Value Store for Dynamic Workloads.",
+    "authors": [
+      "Dingheng Mo",
+      "Fanchao Chen",
+      "Siqiang Luo",
+      "Caihua Shan"
+    ],
+    "conference": "SIGMOD",
+    "year": 2024,
+    "video": "https://drive.google.com/file/d/13wJmJ9tQEyB9M_Gt9dvius0LvkKgAfXd/view?pli=1",
+    "href": "https://arxiv.org/pdf/2308.07013.pdf",
+    "description": "The first work focusing on continous optimization of Key-Value Stores under dynamic workload.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Instance Optimization"
+    ],
+    "id": 4,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Oasis: An Optimal Disjoint Segmented Learned Range Filter.",
+    "authors": [
+      "Guanduo Chen",
+      "Zhenying He",
+      "Meng Li",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2024,
+    "video": "",
+    "href": "/docs/Oasis_Camera_ready.pdf",
+    "description": "The second learned range filter that optimizes the first one (By MIT). ",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Filter"
+    ],
+    "id": 5,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/Woooooow-Pro/Oasis-RangeFilter",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "BIRD: Efficient Approximation of Bidirectional Hidden Personalized PageRank.",
+    "authors": [
+      "Haoyu Liu",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2024,
+    "video": "",
+    "href": "/docs/VLDB24_BIRD.pdf",
+    "description": "Improves the previously best-known time complexity (pseudo-linear in m) to pseudo-linear in n, for BHPPR problem.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 6,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/hyLiu-777/BIRD",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "GENTI: GPU-powered Walk-based Subgraph Extraction for Scalable Representation Learning on Dynamic Graphs.",
+    "authors": [
+      "Zihao Yu",
+      "Ningyi Liao",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2024,
+    "video": "",
+    "href": "/docs/VLDB24_Genti.pdf",
+    "description": "A GPU-oriented subgraph representation learning algorithm on dynamic data.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 7,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/gdmnl/GENTI",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "TIGER: Training Inductive Graph Neural Network for Large-scale Knowledge Graph Reasoning.",
+    "authors": [
+      "Kai Wang",
+      "Yuwei Xu",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2024,
+    "video": "",
+    "href": "/docs/PVLDB24_Kai_TIGER_Final.pdf",
+    "description": "An efficient sub-graph extraction approach for reasoning over large-scale knowledge graphs.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 8,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Personalized PageRanks over Dynamic Graphs -- The Case for Optimizing Quality of Service.",
+    "authors": [
+      "Zulun Zhu",
+      "Siqiang Luo",
+      "Wenqing Lin",
+      "Sibo Wang",
+      "Dingheng Mo",
+      "Chunbo Li"
+    ],
+    "conference": "ICDE",
+    "year": 2024,
+    "video": "",
+    "href": "/docs/Zulun_ICDE.pdf",
+    "description": "The marriage of queuing theory and PPR computation. ",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 9,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Resurrecting Label Propagation for Graphs with Heterophily and Label Noise.",
+    "authors": [
+      "Yao Cheng",
+      "Caihua Shan",
+      "Yifei Shen",
+      "Xiang Li",
+      "Siqiang Luo",
+      "Dongsheng Li"
+    ],
+    "conference": "SIGKDD",
+    "year": 2024,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2310.16560v2",
+    "description": "Revisits the label propagation algorithm (LPA) to enhance its effectiveness on graphs exhibiting heterophily and label noise. ",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 10,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Topology-monitorable Contrastive Learning on Dynamic Graphs.",
+    "authors": [
+      "Zulun Zhu",
+      "Kai Wang",
+      "Haoyu Liu",
+      "Jintang Li",
+      "Siqiang Luo"
+    ],
+    "conference": "SIGKDD",
+    "year": 2024,
+    "video": "",
+    "href": "/docs/KDD24_Zulun.pdf",
+    "description": "Pioneering efforts on studying dynamic graph contrastive learning.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 11,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/ZulunZhu/dynamic-contrastive-learning",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Scalable Decoupling Graph Neural Network with Feature-Oriented Optimization.",
+    "authors": [
+      "Ningyi Liao",
+      "Dingheng Mo",
+      "Siqiang Luo",
+      "Xiang Li",
+      "Pengcheng Yin"
+    ],
+    "conference": "VLDBJ",
+    "year": 2024,
+    "video": "",
+    "href": "/docs/VLDBJ_2024.pdf",
+    "description": "This paper introduces a novel graph neural network (GNN) architecture designed to enhance scalability and performance through decoupling and feature-oriented optimization. The approach separates the learning of node features from the aggregation of graph topology information, allowing for more efficient computation and better scalability. Feature-oriented optimization techniques are applied to improve the quality and relevance of the learned node features. This decoupling strategy significantly boosts the GNN's ability to handle large-scale graphs while maintaining high accuracy, making it ideal for applications such as social network analysis, recommendation systems, and large-scale knowledge graph processing.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 12,
+    "isExtension": true,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "Information-Oriented Random Walks and Pipeline Optimization for Distributed Graph Embedding.",
+    "authors": [
+      "Peng Fang",
+      "Zhenli Li",
+      "Arijit Khan",
+      "Siqiang Luo",
+      "Fang Wang",
+      "Zhan Shi",
+      "Dan Feng"
+    ],
+    "conference": "IEEE TKDE",
+    "year": 2024,
+    "video": "",
+    "href": "",
+    "description": "This paper presents a new method for generating graph embeddings in distributed systems. The approach employs information-oriented random walks to capture more relevant structural and semantic information from the graph. Additionally, it introduces pipeline optimization techniques to enhance the efficiency and scalability of the embedding process. This combination allows for more accurate and meaningful embeddings while reducing computational overhead. The proposed method significantly improves performance in various graph-related tasks such as node classification, link prediction, and community detection, particularly in large-scale distributed environments.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 13,
+    "isExtension": true,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "Massively Parallel Single-Source SimRanks in o(log n) Rounds.",
+    "authors": [
+      "Siqiang Luo*",
+      "Zulun Zhu* (* Order Alphabetically)"
+    ],
+    "conference": "IJCAI",
+    "year": 2024,
+    "video": "",
+    "href": "/docs/IJCAI2024_tech.pdf",
+    "description": "Single-Source SimRank in Massively Parallel Computing Model can be done in o(log n) rounds, improving over the best known results previously.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Theory"
+    ],
+    "id": 14,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "StructAM: Enhancing Address Matching through Semantic Understanding of Structure-aware Information.",
+    "authors": [
+      "Zhaoqi Zhang",
+      "Pasquale Balsebre",
+      "Siqiang Luo",
+      "Zhen Hai",
+      "Jianping Huang"
+    ],
+    "conference": "COLING",
+    "year": 2024,
+    "video": "",
+    "href": "",
+    "description": "StructAM presents a novel approach to address matching by incorporating a deep semantic understanding of the structure-aware information inherent in addresses. Traditional address matching techniques often rely on syntactic comparisons, which can lead to inaccuracies, especially in cases where addresses are incomplete, misspelled, or formatted differently. StructAM addresses these challenges by leveraging advanced natural language processing techniques to understand the underlying structure and semantics of addresses. The method analyzes the components of an address (such as street names, house numbers, postal codes) in a context-aware manner, enabling more accurate matches even in the presence of variations and errors. The system is designed to be robust and scalable, capable of handling large datasets with diverse address formats. Extensive experiments conducted on real-world datasets demonstrate that StructAM significantly outperforms existing methods in terms of both precision and recall. This advancement is particularly valuable for applications in logistics, e-commerce, and public administration, where accurate address matching is critical for service delivery and operational efficiency.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 15,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "LLM as Prompter: Low-resource Inductive Reasoning on Arbitrary Knowledge Graphs.",
+    "authors": [
+      "Kai Wang",
+      "Yuwei Xu",
+      "Zhiyong Wu",
+      "Siqiang Luo"
+    ],
+    "conference": "ACL",
+    "year": 2024,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2402.11804",
+    "description": "It is effective to use large language models (LLMs) as prompters for inductive reasoning on arbitrary knowledge graphs, even under low-resource settings.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "others"
+    ],
+    "id": 16,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "Findings",
+    "isJournal": false
+  },
+  {
+    "title": "Machine Learning for Subgraph Extraction: Methods, Applications and Challenges.",
+    "authors": [
+      "Yow Kai Siong",
+      "Ningyi Liao",
+      "Siqiang Luo",
+      "Reynold Cheng"
+    ],
+    "conference": "PVLDB",
+    "year": 2023,
+    "video": "",
+    "href": "https://siqiangluo.com/docs/Machine_Learning_for_Subgraph_Extraction-PVLDB-Tutorial.pdf",
+    "description": "This tutorial offers a comprehensive survey of machine learning techniques for subgraph extraction, a critical task in graph-based data analysis. ",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 17,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "Tutorial",
+    "isJournal": false
+  },
+  {
+    "title": "Effective and Efficient Route Planning Using Historical Trajectories on Road Networks.",
+    "authors": [
+      "Wei Tian",
+      "Jieming Shi",
+      "Siqiang Luo",
+      "Hui Li",
+      "Xike Xie",
+      "Yuanhang Zou"
+    ],
+    "conference": "PVLDB",
+    "year": 2023,
+    "video": "",
+    "href": "",
+    "description": "A novel approach to route planning that utilizes historical trajectory data to enhance both the effectiveness and efficiency of route computations on road networks. ",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 18,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Distributed Graph Embedding with Information-Oriented Random Walks.",
+    "authors": [
+      "Peng Fang",
+      "Arijit Khan",
+      "Siqiang Luo",
+      "Fang Wang",
+      "Dan Feng",
+      "Zhenli Li",
+      "Wei Yin",
+      "Yuchao Cao"
+    ],
+    "conference": "PVLDB",
+    "year": 2023,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2303.15702.pdf",
+    "description": "A new method for distributed graph embedding that utilizes information-oriented random walks to improve the quality of the embeddings. ",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 19,
+    "isExtension": false,
+    "hasExtension": 13,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "COCLEP: Contrastive Learning-based Semi-Supervised Community Search.",
+    "authors": [
+      "Ling Li",
+      "Siqiang Luo",
+      "Yuhai Zhao",
+      "Caihua Shan",
+      "Zhengkui Wang",
+      "Qin Lu"
+    ],
+    "conference": "ICDE",
+    "year": 2023,
+    "video": "",
+    "href": "/docs/COCLEP__Contrastive_Learning_based_Semi_Supervised_Community_Search__camera_ready_.pdf",
+    "description": "A pioneer effort showing that Graph Contrastive Learning is promising for Community Search.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 20,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Multi-Task Processing in Vertex-Centric Graph Algorithms: Evaluations and Insights.",
+    "authors": [
+      "Siqiang Luo*",
+      "Zichen Zhu*",
+      "Xiaokui Xiao",
+      "Yin Yang",
+      "Chunbo Li",
+      "Ben Kao. (* Equal Contribution)"
+    ],
+    "conference": "EDBT",
+    "year": 2023,
+    "video": "",
+    "href": "https://openproceedings.org/2023/conf/edbt/paper-176.pdf",
+    "description": "An in-depth evaluation of multi-task processing in vertex-centric Graph Algorithms.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph System"
+    ],
+    "id": 22,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Seesaw Counting Filter: A Dynamic Filtering Framework for Vulnerable Negative Keys.",
+    "authors": [
+      "Meng Li",
+      "Deyi Chen",
+      "Haipeng Dai",
+      "Rongbiao Xie",
+      "Siqiang Luo",
+      "Rong Gu",
+      "Tong Yang",
+      "Guihai Chen"
+    ],
+    "conference": "TKDE",
+    "year": 2023,
+    "video": "",
+    "href": "",
+    "description": "A dynamic filtering framework designed to protect against the vulnerabilities associated with negative keys in dynamic data filtering systems. ",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Filter"
+    ],
+    "id": 23,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "Efficient Community Search in Edge-Attributed Graphs.",
+    "authors": [
+      "Ling Li",
+      "Yuhai Zhao",
+      "Siqiang Luo",
+      "Guoren Wang",
+      "Zhengkui Wang"
+    ],
+    "conference": "TKDE",
+    "year": 2023,
+    "video": "",
+    "href": "/docs/Efficient_Community_Search_in_Edge-Attributed_Graphs.pdf",
+    "description": "Design a new community metric over edge-attributed graphs.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 24,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "LD2: Scalable Heterophilous Graph Neural Network with Decoupled Embedding.",
+    "authors": [
+      "Ningyi Liao",
+      "Siqiang Luo",
+      "Xiang Li",
+      "Jieming Shi. "
+    ],
+    "conference": "NeurIPS",
+    "year": 2023,
+    "video": "https://neurips.cc/virtual/2023/poster/72677",
+    "href": "https://openreview.net/pdf?id=7zkFc9TGKz",
+    "description": "A scalable heterophilous GNN with lightweight minibatch training.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 25,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/gdmnl/LD2",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "DMCS : Density Modularity based Community Search.",
+    "authors": [
+      "Junghoon Kim",
+      "Siqiang Luo",
+      "Gao Cong",
+      "Wenyuan Yu. "
+    ],
+    "conference": "SIGMOD",
+    "year": 2022,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2204.07720.pdf",
+    "description": "Design a new community metric dubbed as density modularity.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 27,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Proteus: A Self-Designing Range Filter.",
+    "authors": [
+      "Eric Knorr*",
+      "Baptiste Lemaire*",
+      "Andrew Lim*",
+      "Siqiang Luo",
+      "Huanchen Zhang",
+      "Stratos Idreos",
+      "Michael Mitzenmacher. (* Equal Contribution) "
+    ],
+    "conference": "SIGMOD",
+    "year": 2022,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2207.01503.pdf",
+    "description": "The very first hybrid range filter that combines deterministic trie-structure and probabilistic Bloom filters.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Filter"
+    ],
+    "id": 28,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/Eric-R-Knorr/Proteus",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "SCARA: Scalable Graph Neural Networks with Feature-Oriented Optimization.",
+    "authors": [
+      "Ningyi Liao*",
+      "Dingheng Mo*",
+      "Siqiang Luo",
+      "Xiang Li",
+      "Pengcheng Yin. (* Equal Contribution) "
+    ],
+    "conference": "PVLDB",
+    "year": 2022,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2207.09179.pdf",
+    "description": "A feature-oriented GNN that scales to billion-scale extremely large graphs.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 29,
+    "isExtension": false,
+    "hasExtension": 12,
+    "isVisible": true,
+    "code": "https://github.com/gdmnl/SCARA-PPR",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Example-based Spatial Search at Scale.",
+    "authors": [
+      "Hanyuan Zhang",
+      "Siqiang Luo",
+      "Jieming Shi",
+      "Jing Nathan Yan",
+      "Weiwei Sun. "
+    ],
+    "conference": "ICDE",
+    "year": 2022,
+    "video": "",
+    "href": "https://474ed25d-65f4-464c-95bf-ac85d6c4e9a3.filesusr.com/ugd/87d776_a17c1904528c4288be7d9ec92e377598.pdf",
+    "description": "A scalable algorithm for example-based spatial search.",
+    "imgSrc": "",
+    "keywords": [
+      "spatial"
+    ],
+    "subKeywords": [
+      "others"
+    ],
+    "id": 30,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/algorithm-panda/CSEQ",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "VC-Tune: Tuning and Exploring Distributed Vertex-Centric Graph Algorithms.",
+    "authors": [
+      "Zichen Zhu",
+      "Siqiang Luo",
+      "Xiaokui Xiao",
+      "Yin Yang",
+      "Dingheng Mo",
+      "Yufei Han. "
+    ],
+    "conference": "ICDE",
+    "year": 2022,
+    "video": "",
+    "href": "",
+    "description": "VC-Tune is a powerful tool designed to optimize the performance of distributed vertex-centric Graph Algorithms, which are widely used for processing large-scale graphs in a distributed environment. Vertex-centric systems, where each vertex in the graph is treated as an independent unit of computation, are popular for their scalability and flexibility. However, achieving optimal performance in such systems requires careful tuning of various parameters, such as partitioning strategies, communication overhead, and load balancing, which can be complex and time-consuming. VC-Tune addresses these challenges by providing a comprehensive suite of tools for tuning and exploring different configurations of vertex-centric systems. The tool integrates advanced profiling techniques, automated parameter tuning, and visualization tools to help developers identify performance bottlenecks and explore alternative configurations. The paper provides a detailed overview of VC-Tune's architecture, its key features, and its application to several popular vertex-centric systems. The results from extensive experiments show that VC-Tune can significantly improve the performance of vertex-centric systems, reducing computation time and resource usage while maintaining or even enhancing the accuracy of graph processing tasks. This research is particularly valuable for developers and researchers working with large-scale distributed graphs, offering a practical solution for optimizing system performance.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph System"
+    ],
+    "id": 31,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "Demo",
+    "isJournal": false
+  },
+  {
+    "title": "Single-Source Personalized PageRanks with Workload Robustness.",
+    "authors": [
+      "Dingheng Mo",
+      "Siqiang Luo. "
+    ],
+    "conference": "TKDE",
+    "year": 2022,
+    "video": "",
+    "href": "https://474ed25d-65f4-464c-95bf-ac85d6c4e9a3.filesusr.com/ugd/87d776_661bdefe98314f55b88ea71c92815c73.pdf",
+    "description": "A dynamic PPR approach with theoretical guarantees.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 32,
+    "isExtension": true,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "Seesaw Counting Filter: An Efficient Guardian for Vulnerable Negative Keys During Dynamic Filtering. ",
+    "authors": [
+      "Li Meng",
+      "Deyi Chen",
+      "Haipeng Dai",
+      "Rongbiao Xie",
+      "Siqiang Luo",
+      "Rong Gu",
+      "Tong Yang",
+      "Guihai Chen. "
+    ],
+    "conference": "WWW",
+    "year": 2022,
+    "video": "",
+    "href": "https://yangtonghome.github.io/uploads/Seesaw_counting_filter.pdf",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Filter"
+    ],
+    "id": 33,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Spiking Graph Convolutional Networks. ",
+    "authors": [
+      "Zulun Zhu",
+      "Jiaying Peng",
+      "Jintang Li",
+      "Liang Chen",
+      "Qi Yu",
+      "Siqiang Luo"
+    ],
+    "conference": "IJCAI",
+    "year": 2022,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2205.02767.pdf",
+    "description": "When the energy-saving SNNs meet graphs. ",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 34,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Finding Global Homophily in Graph Neural Networks When Meeting Heterophily. ",
+    "authors": [
+      "Xiang Li",
+      "Renyu Zhu",
+      "Yao Cheng",
+      "Caihua Shan",
+      "Siqiang Luo",
+      "Dongsheng Li",
+      "Weining Qian. "
+    ],
+    "conference": "ICML",
+    "year": 2022,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2205.07308.pdf",
+    "description": "It becomes one of the standard baselines for heterophilous GNNs.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 35,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Agenda: Robust Personalized PageRanks in Evolving Graphs.",
+    "authors": [
+      "Dingheng Mo",
+      "Siqiang Luo. "
+    ],
+    "conference": "CIKM",
+    "year": 2021,
+    "video": "",
+    "href": "https://dl.acm.org/doi/abs/10.1145/3459637.3482317",
+    "description": "Dynamic PPR approach with theorectical guarantees.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 36,
+    "isExtension": false,
+    "hasExtension": 32,
+    "isVisible": true,
+    "code": "https://github.com/gdmnl/Agenda",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Rosetta: A Robust Space-Time Optimized Range Filter for Key-Value Stores.",
+    "authors": [
+      "Siqiang Luo",
+      "Subarna Chatterjee",
+      "Rafael Ketsetsides",
+      "Niv Dayan",
+      "Wilson Qin",
+      "Stratos Idreos. "
+    ],
+    "conference": "SIGMOD",
+    "year": 2020,
+    "video": "https://drive.google.com/file/d/10tMsNwHt-95E7H1b_TDeEHZDOCAxEOCd/view",
+    "href": "https://scholar.harvard.edu/files/stratos/files/rosetta.pdf",
+    "description": "Rosetta now is one of the standard baselines in the field of range filters.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Filter"
+    ],
+    "id": 37,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Baton: Batch One-Hop Personalized PageRanks with Efficiency and Effectiveness.",
+    "authors": [
+      "Siqiang Luo",
+      "Xiaokui Xiao",
+      "Wenqing Lin",
+      "Ben Kao"
+    ],
+    "conference": "TKDE",
+    "year": 2020,
+    "video": "",
+    "href": "https://lostronghku.github.io/pub/baton_TKDE_revision.pdf",
+    "description": "The study proposes one-hop PPR, inspired by the application scenario in Tencent.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 38,
+    "isExtension": true,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "ROAM: A Fundamental Routing Query on Road Networks with Efficiency.",
+    "authors": [
+      "Siqiang Luo",
+      "Reynold Cheng",
+      "Ben Kao",
+      "Xiaokui Xiao",
+      "Shuigeng Zhou",
+      "Jiafeng Hu"
+    ],
+    "conference": "TKDE",
+    "year": 2020,
+    "video": "",
+    "href": "https://lostronghku.github.io/pub/TKDE19-ROAM.pdf",
+    "description": "A fundamental routing query inspired by the application of Ride-Sharing.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "others"
+    ],
+    "id": 39,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "Improved Communication Cost for Distributed PageRank Computation -- A Theorectical Study.",
+    "authors": [
+      "Siqiang Luo"
+    ],
+    "conference": "ICML",
+    "year": 2020,
+    "video": "",
+    "href": "http://proceedings.mlr.press/v119/luo20a/luo20a.pdf",
+    "description": "Improved the communication bandwith of MPC to O(log^3 n) in computing PageRank.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Theory"
+    ],
+    "id": 40,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "MPR - A Partitioning-Replication Framework for Multi-Processing kNN Search on Road Networks.",
+    "authors": [
+      "Siqiang Luo",
+      "Ben Kao",
+      "Xiaowei Wu",
+      "Reynold Cheng"
+    ],
+    "conference": "ICDE",
+    "year": 2019,
+    "video": "",
+    "href": "https://lostronghku.github.io/pub/ParallelKNN.pdf",
+    "description": "A novel adaptive-optimization framework for multi-processing k-nearest neighbor (kNN) search on road networks.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "others"
+    ],
+    "id": 41,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Efficient Batch One-Hop Personalized PageRanks.",
+    "authors": [
+      "Siqiang Luo",
+      "Xiaokui Xiao",
+      "Wenqing Lin",
+      "Ben Kao"
+    ],
+    "conference": "ICDE",
+    "year": 2019,
+    "video": "",
+    "href": "https://ieeexplore.ieee.org/document/8731411",
+    "description": "The study proposes one-hop PPR, inspired by the application scenario in Tencent.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 42,
+    "isExtension": false,
+    "hasExtension": 38,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Distributed PageRank Computation: An Improved Theoretical Study.",
+    "authors": [
+      "Siqiang Luo"
+    ],
+    "conference": "AAAI",
+    "year": 2019,
+    "video": "",
+    "href": "https://ojs.aaai.org/index.php/AAAI/article/view/4363",
+    "description": "Give an improved round-complexity upper-bound O(log log n), and before our results the best known one is =O(sqrt(log n)). ",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Theory"
+    ],
+    "id": 43,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "Spotlight Paper",
+    "isJournal": false
+  },
+  {
+    "title": "On Spatial-Aware Community Search.",
+    "authors": [
+      "Yixiang Fang",
+      "Zheng Wang",
+      "Reynold Cheng",
+      "Xiaodong Li",
+      "Siqiang Luo",
+      "Jiafeng Hu",
+      "Xiaojun Chen"
+    ],
+    "conference": "TKDE",
+    "year": 2019,
+    "video": "",
+    "href": "https://www.cs.hku.hk/data/techreps/document/TR-2016-04.pdf",
+    "description": "Efficiently dentify communities within a graph that are not only structurally cohesive but also spatially relevant. ",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms",
+      "spatial"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 44,
+    "isExtension": true,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "TOAIN: A Throughput Optimizing Adaptive Index for Answering Dynamic kNN Queries on Road Networks.",
+    "authors": [
+      "Siqiang Luo",
+      "Ben Kao",
+      "Guoliang Li",
+      "Jiafeng Hu",
+      "Reynold Cheng",
+      "Yudian Zheng"
+    ],
+    "conference": "PVLDB",
+    "year": 2018,
+    "video": "",
+    "href": "https://www.vldb.org/pvldb/vol11/p594-luo.pdf",
+    "description": "An adaptive index designed to optimize throughput for answering dynamic k-nearest neighbor (kNN) queries on road networks, with theoretical guarantees.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms",
+      "spatial"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 45,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "ROSC: Robust Spectral Clustering on Multi-scale Data.",
+    "authors": [
+      "Xiang Li",
+      "Ben Kao",
+      "Siqiang Luo",
+      "Martin Ester"
+    ],
+    "conference": "WWW",
+    "year": 2018,
+    "video": "",
+    "href": "https://dl.acm.org/doi/pdf/10.1145/3178876.3185993?casa_token=buVl8L6leNAAAAAA:g7Ax_y3rIKVmiVcYnUg7Bme7vSF1GdQdKNqx0C38miecEK2CIwFgAy6YpBp48dCZ_6MrKr2wmy8WAfc",
+    "description": "A robust spectral clustering method designed for multi-scale data.",
+    "imgSrc": "",
+    "keywords": [],
+    "subKeywords": [
+      "Data Mining"
+    ],
+    "id": 46,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Effective Community Search over Large Spatial Graphs.",
+    "authors": [
+      "Yixiang Fang",
+      "Reynold Cheng",
+      "Xiaodong Li",
+      "Siqiang Luo",
+      "Jiafeng Hu"
+    ],
+    "conference": "PVLDB",
+    "year": 2017,
+    "video": "",
+    "href": "http://www.vldb.org/pvldb/vol10/p709-fang.pdf",
+    "description": "Efficiently dentify communities within a graph that are not only structurally cohesive but also spatially relevant.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms",
+      "spatial"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 47,
+    "isExtension": false,
+    "hasExtension": 44,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "C-Explorer: Browsing Communities in Large Graphs.",
+    "authors": [
+      "Yixiang Fang",
+      "Reynold Cheng",
+      "Siqiang Luo",
+      "Jiafeng Hu",
+      "Kai Huang"
+    ],
+    "conference": "PVLDB",
+    "year": 2017,
+    "video": "",
+    "href": "",
+    "description": "C-Explorer is a system designed for browsing and exploring communities in large graphs.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 48,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "Demo",
+    "isJournal": false
+  },
+  {
+    "title": "On Minimal Steiner Maximum-Connected Subgraph Queries.",
+    "authors": [
+      "Jiafeng Hu",
+      "Xiaowei Wu",
+      "Reynold Cheng",
+      "Siqiang Luo",
+      "Yixiang Fang"
+    ],
+    "conference": "TKDE",
+    "year": 2017,
+    "video": "",
+    "href": "https://lostronghku.github.io/tkde17-smcs.pdf",
+    "description": "Efficiently querying minimal Steiner maximum-connected subgraphs in large graphs.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 49,
+    "isExtension": true,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "Effective and efficient attributed community search.",
+    "authors": [
+      "Yixiang Fang",
+      "Reynold Cheng",
+      "Yankai Chen",
+      "Siqiang Luo",
+      "Jiafeng Hu"
+    ],
+    "conference": "VLDBJ",
+    "year": 2017,
+    "video": "",
+    "href": "https://lostronghku.github.io/pub/VLDBJ2017.pdf",
+    "description": "One of the first studies that introduce attributes in community search.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 50,
+    "isExtension": true,
+    "hasExtension": -1,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "On Embedding Uncertain Graphs.",
+    "authors": [
+      "Jiafeng Hu",
+      "Reynold Cheng",
+      "Zhipeng Huang",
+      "Yixiang Fang",
+      "Siqiang Luo"
+    ],
+    "conference": "CIKM",
+    "year": 2017,
+    "video": "",
+    "href": "https://lostronghku.github.io/pub/CIKM17-urge.pdf",
+    "description": "The first study on embedding uncertain graphs.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 51,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "SEQ: Example-based Query for Spatial Objects.",
+    "authors": [
+      "Siqiang Luo",
+      "Jiafeng Hu",
+      "Reynold Cheng",
+      "Jing Yan",
+      "Ben Kao"
+    ],
+    "conference": "CIKM",
+    "year": 2017,
+    "video": "",
+    "href": "https://lostronghku.github.io/pub/cikm17-seq.pdf",
+    "description": "The first study that incorporates the example-based query into spatial database. ",
+    "imgSrc": "",
+    "keywords": [
+      "spatial"
+    ],
+    "subKeywords": [
+      "others"
+    ],
+    "id": 52,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Effective Community Search for Large Attributed Graphs.",
+    "authors": [
+      "Yixiang Fang",
+      "Reynold Cheng",
+      "Siqiang Luo",
+      "Jiafeng Hu"
+    ],
+    "conference": "PVLDB",
+    "year": 2016,
+    "video": "",
+    "href": "http://www.vldb.org/pvldb/vol9/p1233-fang.pdf",
+    "description": "One of the first studies that introduce attributes in community search.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 53,
+    "isExtension": false,
+    "hasExtension": 50,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Querying Minimal Steiner Maximum-Connected Subgraphs in Large Graphs.",
+    "authors": [
+      "Jiafeng Hu",
+      "Xiaowei Wu",
+      "Reynold Cheng",
+      "Siqiang Luo",
+      "Yixiang Fang"
+    ],
+    "conference": "CIKM",
+    "year": 2016,
+    "video": "",
+    "href": "https://dl.acm.org/doi/10.1145/2983323.2983748",
+    "description": "Efficiently querying minimal Steiner maximum-connected subgraphs in large graphs.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 54,
+    "isExtension": false,
+    "hasExtension": 49,
+    "isVisible": false,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Shortest path and distance queries on road networks: towards bridging theory and practice.",
+    "authors": [
+      "Andy Diwen Zhu",
+      "Hui Ma",
+      "Xiaokui Xiao",
+      "Siqiang Luo",
+      "Youze Tang",
+      "Shuigeng Zhou"
+    ],
+    "conference": "SIGMOD",
+    "year": 2013,
+    "video": "",
+    "href": "https://dl.acm.org/doi/10.1145/2463676.2465277",
+    "description": "A shortest path algorithm that has both practical efficiency and desired theoretical complexity.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics"
+    ],
+    "id": 56,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "DISKs: A System for Distributed Spatial Group Keyword Search on Road Networks.",
+    "authors": [
+      "Siqiang Luo",
+      "Yifeng Luo",
+      "Shuigeng Zhou",
+      "Gao Cong",
+      "Jihong Guan"
+    ],
+    "conference": "VLDB",
+    "year": 2012,
+    "video": "",
+    "href": "https://dl.acm.org/doi/10.14778/2367502.2367549",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "others"
+    ],
+    "id": 57,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "VEGA: An Active-tuning Learned Index with Group-Wise Learning Granularity.",
+    "authors": [
+      "Meng Li",
+      "Huayi Chai",
+      "Siqiang Luo",
+      "Haipeng Dai",
+      "Rong Gu",
+      "Jiaqi Zheng",
+      "Guihai Chen"
+    ],
+    "conference": "SIGMOD",
+    "year": 2025,
+    "video": "",
+    "href": "https://dl.acm.org/doi/10.1145/3709736",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized"
+    ],
+    "id": 58,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Aster: Enhancing LSM-structures for Scalable Graph Database.",
+    "authors": [
+      "Dingheng Mo",
+      "Junfeng Liu",
+      "Fan Wang",
+      "Siqiang Luo"
+    ],
+    "conference": "SIGMOD",
+    "year": 2025,
+    "video": "",
+    "href": "https://dl.acm.org/doi/pdf/10.1145/3709662",
+    "description": "A graph database system that leverages LSM-trees to store graph data.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized"
+    ],
+    "id": 59,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/NTU-Siqiang-Group/AsterDB",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Are Joins over LSM-trees Ready: Take RocksDB as an Example.",
+    "authors": [
+      "Weiping Yu",
+      "Fan Wang",
+      "Xuwei Zhang",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2025,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2501.16759",
+    "description": "A comprehensive benchmark evaluating the overhead of joins over LSM-trees.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized"
+    ],
+    "id": 60,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/we1pingyu/lsmjoin",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Advances in Designing Scalable Graph Neural Networks: The Perspective of Graph Data Management.",
+    "authors": [
+      "Ningyi Liao",
+      "Siqiang Luo",
+      "Xiaokui Xiao",
+      "Reynold Cheng"
+    ],
+    "conference": "SIGMOD",
+    "year": 2025,
+    "video": "",
+    "href": "/docs/Advances_in_Scalable_GNNs_gen.pdf",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 61,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "Tutorial",
+    "isJournal": false
+  },
+  {
+    "title": "Graph Percolation Embeddings for Efficient Knowledge Graph Reasoning.",
+    "authors": [
+      "Kai Wang",
+      "Dan Lin",
+      "Siqiang Luo"
+    ],
+    "conference": "IEEE TKDE",
+    "year": 2025,
+    "video": "",
+    "href": "https://ieeexplore.ieee.org/document/10770758",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning"
+    ],
+    "id": 62,
+    "isExtension": true,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": true
+  },
+  {
+    "title": "How to Grow an LSM-tree? Towards Bridging The Gap Between Theory and Practice.",
+    "authors": [
+      "Dingheng Mo",
+      "Siqiang Luo",
+      "Stratos Idreos"
+    ],
+    "conference": "SIGMOD",
+    "year": 2025,
+    "video": "",
+    "href": "https://dl.acm.org/doi/pdf/10.1145/3725310",
+    "description": "How to Grow an LSM-tree? A serious revisit of LSM-tree data ingestion to bridge the gap between theory and systems.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Instance Optimization"
+    ],
+    "id": 63,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "SIGMA: An Efficient Heterophilous Graph Neural Network with Fast Global Aggregation.",
+    "authors": [
+      "Haoyu Liu",
+      "Ningyi Liao", 
+      "Siqiang Luo"
+    ],
+    "conference": "ICDE",
+    "year": 2025,
+    "video": "",
+    "href": "https://arxiv.org/abs/2305.09958",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 64,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/hyLiu-777/SIGMA",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Finding Near-Optimal Maximum Set of Disjoint k-Cliques in Real-World Social Networks.",
+    "authors": [
+      "Wenqing Lin",
+      "Xin Chen",
+      "Haoxuan Xie",
+      "Sibo Wang", 
+      "Siqiang Luo"
+    ],
+    "conference": "ICDE",
+    "year": 2025,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2503.20299",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Theory" 
+    ],
+    "id": 65,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "OMeGa: Boosting Large-scale Graph Embeddings with Heterogeneous Memory Processing.", 
+    "authors": [
+      "Peng Fang",
+      "Siqiang Luo",
+      "Fang Wang",
+      "Bolong Zheng", 
+      "Hong Jiang",
+      "Dan Feng",
+      "Hechang Pan", 
+      "Xinyu Wan"
+    ],
+    "conference": "ICDE",
+    "year": 2025,
+    "video": "",
+    "href": "https://ieeexplore.ieee.org/document/11113136",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 66,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Unifews: You Need Fewer Operations for Efficient Graph Neural Networks.", 
+    "authors": [
+      "Ningyi Liao",
+      "Zihao Yu",
+      "Ruixiao Zeng",
+      "Siqiang Luo" 
+    ],
+    "conference": "ICML",
+    "year": 2025,
+    "video": "",
+    "href": "https://openreview.net/pdf?id=INg866tEaT",
+    "description": "For graph neural networks, simple edge pruning can be powerful.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 67,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/gdmnl/Unifews",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "A Comprehensive Benchmark on Spectral GNNs: The lmpact on Efficiency, Memory, and Effectiveness.", 
+    "authors": [
+      "Ningyi Liao",
+      "Haoyu Liu",
+      "Zulun Zhu",
+      "Siqiang Luo",
+      "Laks V.S. Lakshmanan" 
+    ],
+    "conference": "SIGMOD",
+    "year": 2026,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2406.09675",
+    "description": "Most Graph Neural Network models can be put in the form of Spectral GNNs. This study unifies many GNN models in the same framework and gives a comprehensive comparison.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 68,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/gdmnl/Spectral-GNN-Benchmark",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "HubGT: Fast Graph Transformers with Decoupled Hierarchy Labelling.", 
+    "authors": [
+      "Ningyi Liao",
+      "Zihao Yu",
+      "Siqiang Luo",
+      "Gao Cong" 
+    ],
+    "conference": "NeurIPS",
+    "year": 2025,
+    "video": "",
+    "href": "https://openreview.net/pdf?id=OJMLzo8rEX",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 69,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/gdmnl/HubGT",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "When Deepfake Detection Meets Graph Neural Network: a Unified and Lightweight Framework.", 
+    "authors": [
+      "Haoyu Liu*",
+      "Chaoyu Gong*",
+      "Mengke He",
+      "Jiate Li",
+      "Kai Han",
+      "Siqiang Luo  (* Equal Contribution)"
+    ],
+    "conference": "SIGKDD",
+    "year": 2026,
+    "video": "",
+    "href": "https://dl.acm.org/doi/pdf/10.1145/3770854.3780219",
+    "description": "Can graph models help with AI video analysis? Here is an answer.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 71,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "ArceKV: Towards Workload-driven LSM-compactions for Key-Value Store Under Dynamic Workloads.", 
+    "authors": [
+      "Junfeng Liu",
+      "Haoxuan Xie",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2026,
+    "video": "",
+    "href": "https://www.vldb.org/pvldb/vol19/p958-liu.pdf",
+    "description": "Autonomous key-value stores for fully dynamic online workloads have been achieved!",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Instance Optimization" 
+    ],
+    "id": 72,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "RadixGraph: A Fast, Space-Optimized Data Structure for Dynamic Graph Storage", 
+    "authors": [
+      "Haoxuan Xie",
+      "Junfeng Liu",
+      "Siqiang Luo"
+    ],
+    "conference": "SIGMOD",
+    "year": 2026,
+    "video": "",
+    "href": "https://dl.acm.org/doi/pdf/10.1145/3786686",
+    "description": "A graph storage system designed for intensive graph updates.",
+    "imgSrc": "",
+     "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 73,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/ForwardStar/RadixGraph",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Graph-Based Approaches and Functionalities in Retrieval-Augmented Generation: A Comprehensive Survey", 
+    "authors": [
+      "Zulun Zhu",
+      "Tiancheng Huang",
+      "Kai Wang",
+      "Junda Ye",
+      "Xinghe Chen",
+      "Siqiang Luo"
+    ],
+    "conference": "ACM Computing Survey",
+    "year": 2026,
+    "video": "",
+    "href": "https://dl.acm.org/doi/epdf/10.1145/3795880",
+    "description": "This survey introduces most topics lying in the intersection between graphs and RAG.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph System" 
+    ],
+    "id": 74,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Near-Optimality for Single-Source Personalized PageRank.", 
+    "authors": [
+      "Xinpeng Jiang*",
+      "Haoyu Liu*",
+      "Siqiang Luo*",
+      "Xiaokui Xiao*  (* Order Alphabetically)"
+    ],
+    "conference": "PODS",
+    "year": 2026,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2507.14462",
+    "description": "PPR has been improving over 2 decades; for the first time, we largely close the gap between upper bound and lower bound.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Theory" 
+    ],
+    "id": 75,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Are Learned DBMS Components Robust to Workload Drift?", 
+    "authors": [
+      "Zizhong Meng",
+      "Gao Cong",
+      "Siqiang Luo"
+    ],
+    "conference": "SIGMOD",
+    "year": 2026,
+    "video": "",
+    "href": "https://dl.acm.org/doi/pdf/10.1145/3802014",
+    "description": "Learning for Database components often assumes the testing workload has the same distribution with the training workload. Is the assumption reliable? This study answers the question.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 76,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "DIFFCOM: Conditional Discrete Diffusion Model for Community Search.", 
+    "authors": [
+      "Ling Li",
+      "Liang Bai",
+      "Siqiang Luo",
+      "Yejiang Wang",
+      "Yuhai Zhao"
+    ],
+    "conference": "ICDE",
+    "year": 2026,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics" 
+    ],
+    "id": 77,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Modality-free Graph In-context Alignment.", 
+    "authors": [
+      "Wei Zhuo",
+      "Siqiang Luo"
+    ],
+    "conference": "ICLR (Oral)",
+    "year": 2026,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2603.13434",
+    "description": "Without text in graphs, can you still effectively do domain alignment for graph models? This paper provides an approach.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Theory" 
+    ],
+    "id": 78,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://github.com/JhuoW/MF-GIA",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "What Makes a Desired Graph for Relational Deep Learning?", 
+    "authors": [
+      "Cheng Yao",
+      "Siqiang Luo"
+    ],
+    "conference": "ICML",
+    "year": 2026,
+    "video": "",
+    "href": "",
+    "description": "Learning over relation database often model the DB as a graph, based on DB schema. This is not correct.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics" 
+    ],
+    "id": 79,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "https://arxiv.org/pdf/2606.08491",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Evaluating Learned Indexes in LSM-tree Systems: Benchmarks, Insights and Design Choices.", 
+    "authors": [
+      "Junfeng Liu", 
+      "Jiarui Ye", 
+      "Mengshi Chen", 
+      "Meng Li", 
+      "Siqiang Luo"
+    ],
+    "conference": "EDBT",
+    "year": 2026,
+    "video": "",
+    "href": "https://www.openproceedings.org/2026/conf/edbt/paper-111.pdf",
+    "description": "Is learned index really effective in LSM-tree systems? This study answers this question.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Instance Optimization" 
+    ],
+    "id": 81,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "AdCache: Adaptive Cache Management with Admission Control for LSM-tree Key-Value Stores.", 
+    "authors": [
+      "Jiarui Ye", 
+      "Junfeng Liu", 
+      "Siqiang Luo"
+    ],
+    "conference": "EDBT",
+    "year": 2026,
+    "video": "",
+    "href": "https://www.openproceedings.org/2026/conf/edbt/paper-89.pdf",
+    "description": "Cache management is a core issue in LSM-tree systems; this paper provides an adaptive approach to address the issue.",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Instance Optimization" 
+    ],
+    "id": 82,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "VectorMaton: Efficient Vector Search with Pattern Constraints via an Enhanced Suffix Automaton.", 
+    "authors": [
+      "Haoxuan Xie",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2026,
+    "video": "",
+    "href": "https://arxiv.org/pdf/2603.01525",
+    "description": "Vector search with string filter!",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 83,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Scalable Graph Kernel Query with Error Guarantees.", 
+    "authors": [
+      "Changan Liu",
+      "Haoyu Liu",
+      "Siqiang Luo",
+      "Laks V.S. Lakshmanan"      
+    ],
+    "conference": "PVLDB",
+    "year": 2026,
+    "video": "",
+    "href": "",
+    "description": "Scaling up graph kernel queries with error guarantees.",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Data Analytics" 
+    ],
+    "id": 84,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Replace or Augment: Rethinking the Role of Learned Indexes in Relational Databases.", 
+    "authors": [
+      "Zhipeng Chen",
+      "Meng Li",
+      "Hancheng Wang",
+      "Junhan Lv",
+      "Haipeng Dai",
+      "Siqiang Luo"     
+    ],
+    "conference": "PVLDB",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 85,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "Don't Forget Range Delete! Enhancing LSM-based Key-Value Stores with More Compatible Lookups and Deletes.", 
+    "authors": [
+      "Fan Wang",
+      "Dingheng Mo",
+      "Siqiang Luo"     
+    ],
+    "conference": "SIGMOD",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Instance Optimization" 
+    ],
+    "id": 86,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "RDL-Bench: A Benchmark for Task-Aware Question Answering over Relational Databases.", 
+    "authors": [
+      "Yao Cheng",
+      "Siqiang Luo"     
+    ],
+    "conference": "ICDE",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 87,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "ReGraph: Iterative Graph Reading for Open-Ended Reasoning with Large Language Models.", 
+    "authors": [
+      "Wei Zhuo",
+      "Siqiang Luo"     
+    ],
+    "conference": "ICLR",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Graph Algorithms"
+    ],
+    "subKeywords": [
+      "Graph Learning" 
+    ],
+    "id": 88,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "ARTEA: Theory-Guided Hierarchical Graph Index for High-Performance ANN Search.", 
+    "authors": [
+      "Weitang Ye",
+      "Dingheng Mo",
+      "Siqiang Luo"
+    ],
+    "conference": "PVLDB",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 89,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  },
+  {
+    "title": "ResCard: A Residual Compositional Cardinality Estimator Conditioned on DBMS Statistics.", 
+    "authors": [
+      "Zizhong Meng",
+      "Cheng Long",
+      "Siqiang Luo",
+      "Gao Cong"
+    ],
+    "conference": "SIGMOD",
+    "year": 2027,
+    "video": "",
+    "href": "",
+    "description": "",
+    "imgSrc": "",
+    "keywords": [
+      "Data Systems"
+    ],
+    "subKeywords": [
+      "Application Specialized" 
+    ],
+    "id": 90,
+    "isExtension": false,
+    "hasExtension": -1,
+    "isVisible": true,
+    "code": "",
+    "confExtra": "",
+    "isJournal": false
+  }
+]
